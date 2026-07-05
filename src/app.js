@@ -4,8 +4,16 @@ const cookieParser = require("cookie-parser")
 
 const app = express()
 
+const allowedOrigins = [
+    "http://localhost:5173",
+    "http://localhost:3000",
+    process.env.FRONTEND_URL,
+    "https://interview-master-md9j8k6us-subhambisois-projects.vercel.app",
+    "https://interview-master-ai-eight.vercel.app"
+].filter(Boolean);
+
 app.use(cors({
-    origin: ["http://localhost:5173", "http://localhost:3000"],
+    origin: allowedOrigins,
     credentials: true
 }))
 app.use(express.json())
