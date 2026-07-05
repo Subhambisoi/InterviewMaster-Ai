@@ -1,0 +1,43 @@
+{
+  "info": {
+    "name": "interview-ai",
+    "description": "Authentication requests for the local interview AI app",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Authentication",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"username\": \"test\",\n  \"email\": \"test@test.com\",\n  \"password\": \"test\"\n}"
+            },
+            "url": {
+              "raw": "http://localhost:3000/api/auth./register",
+              "protocol": "http",
+              "host": [
+                "localhost"
+              ],
+              "port": "3000",
+              "path": [
+                "api",
+                "auth.",
+                "register"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
